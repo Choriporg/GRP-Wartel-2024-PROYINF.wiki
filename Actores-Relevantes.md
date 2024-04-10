@@ -1,0 +1,3 @@
+- Cardiólogo
+- Radiólogo
+- Investigador
