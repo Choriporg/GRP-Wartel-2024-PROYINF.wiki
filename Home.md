@@ -1,5 +1,5 @@
 Wiki grupo Telware
-- [Objetivos]()
+- [Objetivos](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Objetivos)
 - [Actores Relevantes](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Actores-Relevantes)
 - [Diagrama de Contexto](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Diagrama-de-Contexto)
 - [Modelo de Dominio]()
