@@ -1,1 +1,1 @@
-por completar
+![Modelo de Dominio](https://cdn.discordapp.com/attachments/1107778970671403010/1228040385465421924/modelo-dominio.jpg?ex=662a98bb&is=661823bb&hm=07f8907e85019c459ba3c9c48a9e0da9b4a5b152cd99b36371d4877138eaa432&)
