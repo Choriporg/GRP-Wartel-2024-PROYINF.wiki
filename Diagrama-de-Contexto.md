@@ -1,1 +1,1 @@
-por completar
+![Diagrama de Contexto](https://cdn.discordapp.com/attachments/1107778970671403010/1228032500929138789/WhatsApp_Image_2024-04-11_at_13.13.44.jpeg?ex=662a9163&is=66181c63&hm=ec016ed977f0133270f36813c89e38d77fc4e9801aa90c878ae3a8e3d90e43d9&)
