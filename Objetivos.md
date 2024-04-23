@@ -1,4 +1,3 @@
-**OBJETIVOS**
 
 * La aplicación es capaz de realizar mediciones reales de la imagen
 * La aplicación puede utilizar las mediciones obtenidas para entregar información relevante solicitada.
