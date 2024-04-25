@@ -4,3 +4,4 @@ Wiki grupo Telware
 - [Actores Relevantes](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Actores-Relevantes)
 - [Diagrama de Contexto](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Diagrama-de-Contexto)
 - [Modelo de Dominio](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Modelo-de-Dominio)
+- [Prototipo Interfaz de Usuario](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Prototipo-de-Interfaz-de-Usuario)
