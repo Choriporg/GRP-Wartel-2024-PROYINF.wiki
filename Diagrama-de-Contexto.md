@@ -1,5 +1,5 @@
 
-![Imagen de WhatsApp 2024-05-07 a las 10 05 52_36260b32](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/assets/132022641/f3b6954c-a706-4f67-a187-77cc0578b869)
+![Imagen de WhatsApp 2024-05-07 a las 10 05 52_be402ad8](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/assets/132022641/b9734cba-ad6d-4c97-8a9b-81b0a0498fe7)
 
 
 En este diagrama consideramos como agentes al radiólogo, cardiólogo e investigador, y además, incluimos la interfaz de usuario.
