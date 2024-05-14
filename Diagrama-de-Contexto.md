@@ -1,4 +1,6 @@
-![Diagrama de Contexto](https://cdn.discordapp.com/attachments/1107778970671403010/1228032500929138789/WhatsApp_Image_2024-04-11_at_13.13.44.jpeg?ex=662a9163&is=66181c63&hm=ec016ed977f0133270f36813c89e38d77fc4e9801aa90c878ae3a8e3d90e43d9&)
+
+![Imagen de WhatsApp 2024-05-07 a las 10 05 52_36260b32](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/assets/132022641/f3b6954c-a706-4f67-a187-77cc0578b869)
+
 
 En este diagrama consideramos como agentes al radiólogo, cardiólogo e investigador, y además, incluimos la interfaz de usuario.
 
