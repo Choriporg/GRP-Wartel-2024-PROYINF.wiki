@@ -34,7 +34,6 @@
 
 - Handler de la imagen para mostrarla, moverla y rotarla. Para esto deberá obtener los pixeles que no se están mostrando desde el modelo.
 
-## 3.- Modelo:
-
-Para este proyecto, no se utilizará una base de datos, ya que todo se manejará en memoria y no se guardarán los datos para mantener la confidencialidad, por lo que el modelo sería un modelo de clases, similar al [modelo de dominio](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Modelo-de-Dominio)
+## 3.- Modelo: 
+**Por petición del cliente no aplica incluir un modelo, ya que la aplicación no tendrá persistencia de datos para mantener la confidencialidad de las imágenes.**
 
