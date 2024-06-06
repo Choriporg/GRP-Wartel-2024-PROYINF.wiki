@@ -35,4 +35,4 @@
 - Handler de la imagen para mostrarla, moverla y rotarla. Para esto deberá obtener los pixeles que no se están mostrando desde el modelo.
 
 ## 3.- Modelo: 
-**Por petición del cliente no aplica incluir un modelo, ya que la aplicación no tendrá persistencia de datos para mantener la confidencialidad de las imágenes.**
+**Por petición del cliente no aplica incluir un modelo, ya que la aplicación no tendrá persistencia de datos para mantener la confidencialidad de las imágenes, nuestro software utiliza memoria del systema para almacenar todos los datos necesarios para su funcionamiento, una vez cerrado el programa esta no persiste de ninguna forma**
