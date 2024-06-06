@@ -27,4 +27,4 @@ Debajo de esta sección de la vista, la interfaz tendrá dos ventanas una donde 
 
 Prototipo actual (Hito 4):
 
-- [newPrototype.pdf](file:///C:/Users/jcons/Downloads/newPrototype.pdf)
+- [newPrototype.pdf](https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:697594e3-05dc-4a1c-9556-d06fcd231983)
