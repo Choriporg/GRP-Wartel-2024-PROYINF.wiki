@@ -1,13 +1,15 @@
 ## Explicación
 
-### _Vista 1:_
+En un principio se habían planeado dos vistas. Sin embargo, por dificultades que se presentaron al manejar el cambio de vista decidimos cambiar esto, de modo que ahora habrá una vista única.
 
-En el primer archivo se puede ver un prototipo de la primera vista que tendrá la interfaz. En esta vista el elemento principal será un botón que abrirá una pestaña para subir la imagen.
+Prototipo anterior
 - [Vista 1.pdf](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/files/15102057/prototipo-telware.pdf)
+- [Vista 2.pdf](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/files/15102075/prototipo2.pdf)
 
-### _Vista 2:_
+En esta vista en primer lugar se deberá subir la imagen que se desea visualizar utilizando el botón para seleccionar una imagen de su computador.
 
-En el segundo archivo se ve la pestaña a la que se accede después de subir la imagen, en esta vista se tiene un menú desplegable donde se selecciona la forma que se quiere ingresar. Estas formas serán:
+Después de subir la imagen ya se podrá utilizar las herramientas que están a su disposición, tales como el menú desplegable donde se selecciona la forma que se quiere ingresar. Estas formas serán:
+
 1. Elipses. 
 2. Círculos. 
 3. Polígonos. 
@@ -23,5 +25,4 @@ Para terminar de explicar la parte superior de esta vista, existirá un botón q
 
 Debajo de esta sección de la vista, la interfaz tendrá dos ventanas una donde se mostrarán las estadísticas de las formas ingresadas. Al lado de esta ventana se encontrará la ventana principal donde se mostrará la imagen.
 
-Por último, al costado habrán dos pequeños botones cada uno con un símbolo de lupa, que serán utilizados para acercar o alejar la imagen.
-- [Vista 2.pdf](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/files/15102075/prototipo2.pdf)
+Prototipo actual (Hito 4):
