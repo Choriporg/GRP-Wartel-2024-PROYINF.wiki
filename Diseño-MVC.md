@@ -36,3 +36,8 @@
 
 ## 3.- Modelo: 
 **Por petición del cliente no aplica incluir un modelo, ya que la aplicación no tendrá persistencia de datos para mantener la confidencialidad de las imágenes, nuestro software utiliza memoria del systema para almacenar todos los datos necesarios para su funcionamiento, una vez cerrado el programa esta no persiste de ninguna forma**
+
+- Imagenes tipo DICOM
+
+- Utilización de memoria del sistema para el almacenamiento temporal de los datos del sistema, en particular, los datos obtenidos por la inserción y/o calculo de funciones serán almacenadas en una lista
+
