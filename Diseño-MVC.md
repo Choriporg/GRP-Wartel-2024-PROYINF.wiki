@@ -1,6 +1,6 @@
 ## 1.- Vista:
 
-### - Elementos de las vistas: Entre ambas vistas se tienen los elementos:
+### - Elementos de la vista:
 
     1. Botón de subir archivo.
     2. Menú desplegable.
@@ -15,10 +15,8 @@
 
 ### Elementos del controlador: Éstos serán los responsables de conectar la vista con el modelo.
 
-#### En la vista 1 se manejará:
+#### En la vista se manejará:
 - Listener del botón de subir archivo, que se activará en el momento en que el usuario lo presione y, abrirá una ventana externa en la que el usuario deberá subir la imagen que se desea visualizar y entregarla al modelo para que la almacene en memoria.
-
-####  En la vista 2 se manejará:
 
 - Handler del menú desplegable, que obtiene la elección de la figura, línea o ángulo que se desea medir, las sobrepone en la imagen y obtiene su ubicación.
 
