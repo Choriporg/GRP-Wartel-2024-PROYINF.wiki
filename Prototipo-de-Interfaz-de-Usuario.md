@@ -6,6 +6,10 @@ Prototipo anterior
 - [Vista 1.pdf](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/files/15102057/prototipo-telware.pdf)
 - [Vista 2.pdf](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/files/15102075/prototipo2.pdf)
 
+Prototipo actual (Hito 4):
+
+- [newPrototype.pdf](https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:697594e3-05dc-4a1c-9556-d06fcd231983)
+
 En esta vista en primer lugar se deberá subir la imagen que se desea visualizar utilizando el botón para seleccionar una imagen de su computador.
 
 Después de subir la imagen ya se podrá utilizar las herramientas que están a su disposición, tales como el menú desplegable donde se selecciona la forma que se quiere ingresar. Estas formas serán:
@@ -24,7 +28,3 @@ Al lado de este menú desplegable se pueden ver 3 botones donde cada uno selecci
 Para terminar de explicar la parte superior de esta vista, existirá un botón que permitirá seleccionar una forma y eliminarla.
 
 Debajo de esta sección de la vista, la interfaz tendrá dos ventanas una donde se mostrarán las estadísticas de las formas ingresadas. Al lado de esta ventana se encontrará la ventana principal donde se mostrará la imagen.
-
-Prototipo actual (Hito 4):
-
-- [newPrototype.pdf](https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:697594e3-05dc-4a1c-9556-d06fcd231983)
