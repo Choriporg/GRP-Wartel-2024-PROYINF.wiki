@@ -1,3 +1,5 @@
+![MVC](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/assets/129646434/d961358d-ec16-4a73-b285-a62ae59f7ccc)
+
 ## 1.- Vista:
 
 ### - Elementos de la vista:
@@ -34,6 +36,3 @@
 
 ## 3.- Modelo: 
 **Por petición del cliente no aplica incluir un modelo, ya que la aplicación no tendrá persistencia de datos para mantener la confidencialidad de las imágenes.**
-
-
-![MVC](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/assets/129646434/d961358d-ec16-4a73-b285-a62ae59f7ccc)
