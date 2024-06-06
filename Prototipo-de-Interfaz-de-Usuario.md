@@ -27,4 +27,4 @@ Debajo de esta sección de la vista, la interfaz tendrá dos ventanas una donde 
 
 Prototipo actual (Hito 4):
 
-- [newPrototype.pdf](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/files/15102057/newPrototype.pdf)
+- [newPrototype.pdf](file:///C:/Users/jcons/Downloads/newPrototype.pdf)
