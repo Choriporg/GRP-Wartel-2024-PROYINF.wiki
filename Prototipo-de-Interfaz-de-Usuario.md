@@ -26,3 +26,5 @@ Para terminar de explicar la parte superior de esta vista, existirá un botón q
 Debajo de esta sección de la vista, la interfaz tendrá dos ventanas una donde se mostrarán las estadísticas de las formas ingresadas. Al lado de esta ventana se encontrará la ventana principal donde se mostrará la imagen.
 
 Prototipo actual (Hito 4):
+
+- [newPrototype.pdf](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/files/15102057/newPrototype.pdf)
