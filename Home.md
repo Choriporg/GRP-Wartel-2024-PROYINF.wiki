@@ -7,6 +7,6 @@ Wiki grupo Telware
 - [Diseño MVC](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Dise%C3%B1o-MVC)
 - [Modelo de Dominio](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Modelo-de-Dominio)
 - [Prototipo Interfaz de Usuario](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Prototipo-de-Interfaz-de-Usuario)
-- [Servicios](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Objetivos)
+- [Servicios](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Servicios)
 - [Resultados finales](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Resultados-finales)
 
