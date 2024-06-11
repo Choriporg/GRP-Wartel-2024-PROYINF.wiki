@@ -1,0 +1,2 @@
+Deberá documentar la forma en que se utilizará una API (en el contexto del escenario relevante identificado en la
+realización del prototipo).Recuerde que debe haber coherencia entre lo documentado y los avances realizados.
