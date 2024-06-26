@@ -1,11 +1,3 @@
-Documentar:
-
-o Los aspectos que lograron ser trabajados (los cuales deben ser coherentes con las HU documentadas).
-o Indicar si lograron cumplir con los objetivos que como grupo se plantearon. Como grupo deben ser capaces de responder la pregunta, ¿Fue un éxito el proyecto?
-o Dependiendo de la apreciación que tengan como grupo respecto al punto anterior, indiquen los principales puntos que influyeron en el resultado del proyecto.
-o Deberán incluir un enlace a un video (de no más de 5 minutos) en el README (el video debe poder ser accesible, en caso contrario se considerará como no
-realizado) donde como grupo muestren el resultado final del sistema implementado (o lo que lograron implementar).
-
 ## Aspectos Trabajados
 -  De la HU que decidimos implementar, solo se logró mostrar la imagen por defecto, y por un problema de entendimiento de como funciona DICOM durante el desarrollo del Hito 5 notamos que un set de imágenes de prueba corresponden a la toma de un solo examen.
 
