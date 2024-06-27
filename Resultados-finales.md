@@ -16,7 +16,7 @@ De la H003:
   - Se cumple el segundo criterio al permitir realizar las anotaciones.
   - Se cumple el tercer criterio dado que se logra descargar el informe en PDF con la información asociada a la serie de imágenes.
 
-- Según los puntos anteriores entonces, podemos definir que el estado de logro del proyecto actualmente es de un 40% .
+Según los puntos anteriores entonces, podemos definir que el estado de logro del proyecto actualmente es de un 40% .
 
 
 ## Factores del Desenlace
