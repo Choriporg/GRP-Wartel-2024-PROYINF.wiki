@@ -1,5 +1,5 @@
 ## Aspectos Trabajados
--  De la HU001 que decidimos implementar, solo se logró mostrar la imagen por defecto, y por un problema de entendimiento de como funciona DICOM durante el desarrollo del Hito 5 notamos que un set de imágenes de prueba corresponden a la toma de un solo examen. De la HU003, se realizo toda la implementación con éxito. 
+-  De la HU001 que decidimos implementar, solo se logró mostrar la imagen por defecto, y por un problema de entendimiento de como funciona DICOM durante el desarrollo del Hito 5 notamos que un set de imágenes de prueba corresponden a la toma de un solo examen. De la HU003, la cual decidimos implementarla en el Hito 6, modificando algunos de sus criterios de aceptación, se logro implementar por completo.
 
 
 ## Objetivos Logrados
