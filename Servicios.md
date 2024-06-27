@@ -73,3 +73,5 @@ Al abrir la aplicación web y seleccionar una serie de imágenes DICOM utilizare
 Puntos importantes a considerar:
 
 Para el uso de esta API deberemos implementar el botón guardar para las anotaciones que en este momento no existe, pues no estamos trabajando con APIs.
+
+Por ultimo, notamos que el uso de esta API seria muy beneficioso para nuestra aplicación ya que la lógica de negocio y el almacenamiento de datos están desacoplados de la interfaz de usuario. También, facilita el mantenimiento y la actualización del sistema, pues cualquier cambio en la lógica de negocio se puede realizar en la API sin afectar directamente la aplicación cliente. Por otro lado, mejora el almacenamiento y la recuperación de los datos, por ejemplo, podemos utilizar el método POST/GuardarResonancias para guardar estos datos cada vez que se cargue un nuevo conjunto de imágenes DICOM en la aplicación.
