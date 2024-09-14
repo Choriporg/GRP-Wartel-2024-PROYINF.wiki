@@ -9,5 +9,5 @@ Wiki grupo Wartel:
 - [Prototipo Interfaz de Usuario](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Prototipo-de-Interfaz-de-Usuario)
 - [Servicios](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Servicios)
 - [Resultados finales (2024-01)](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/wiki/Resultados-finales)
-- [Cambios solicitados por el cliente (2024-02)](https://github.com/Choriporg/GRP-Wartel-2024-PROYINF/wiki/Cambios-realizados-por-el-cliente:)
+- [Cambios solicitados por el cliente (2024-02)](https://github.com/Choriporg/GRP-Wartel-2024-PROYINF/wiki/Cambios-realizados-por-el-cliente)
 
