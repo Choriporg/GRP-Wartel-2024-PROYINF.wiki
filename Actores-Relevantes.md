@@ -12,3 +12,6 @@ Los actores relevantes son:
 
 - Investigador: 
       Ya que para realizar avances médicos se necesita realizar mediciones en casos reales, como las anomalías que pueden producir algunas enfermedades esto con el fin de realizar deducciones y conclusiones sobre las imágenes medicas y lo que presentan.
+
+- Cardiólogo: 
+      Es el médico que solicita la imagen y es la que realiza el análisis final utilizando la imagen y el informe realizado por el radiólogo, y genera un diagnóstico.
