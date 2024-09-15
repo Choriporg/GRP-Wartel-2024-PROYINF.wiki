@@ -1,5 +1,5 @@
 
-![Imagen de WhatsApp 2024-05-07 a las 10 05 52_36260b32](https://github.com/Choriporg/GRP-Telware-2024-PROYINF/assets/132022641/7f79490f-cfa3-4a97-9747-97ada21d622f)
+![WhatsApp Image 2024-09-15 at 18 35 34](https://github.com/user-attachments/assets/c3399c17-7298-4590-8018-6b6a6d377d77)
 
 
 ## Explicación:
