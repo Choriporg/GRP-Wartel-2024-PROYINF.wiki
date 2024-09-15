@@ -18,8 +18,5 @@ Este modelo de dominio explica el flujo interno de como debe funcionar la aplica
 
 - El diagrama está pensado en que se sube y trabaja solo con una imagen a la vez, esto fue consultado con el cliente previamente. 
 
-## Justificación mantención del modelo de dominio (2024-2):
-En base a los nuevos requerimientos a incorporar en el proyecto, los cuales se enfocan principalmente en el procesamiento de la imagen no consideramos que sea necesario cambiar el modelo de dominio.
-
 
 
