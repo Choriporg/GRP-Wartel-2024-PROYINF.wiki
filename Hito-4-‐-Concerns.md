@@ -25,7 +25,8 @@
 
 **Trade-Offs**
 
-### **Trade-Off 1:** En este proyecto no estamos desarrollando la posibilidad de que la aplicación sea escalable horizontalmente, debido a la limitación que tenemos como estudiantes para realizar algo así. Es debido a esto, que nos estamos enfocando en mejorar el rendimiento de la aplicación.
+### **Trade-Off 1:** 
+En este proyecto no estamos desarrollando la posibilidad de que la aplicación sea escalable horizontalmente, debido a la limitación que tenemos como estudiantes para realizar algo así. Es debido a esto, que nos estamos enfocando en mejorar el rendimiento de la aplicación.
 
 Esta decisión la tomamos basándonos en el hecho de que permitir que la aplicación sea escalable horizontalmente, implicaría dedicar una parte significante del tiempo para implentarlo, ya que no tenemos experiencia en plataformas que lo permitan como Docker ni Kubernetes. Lo cual aumenta el costo al incluir la curva de aprendizaje.
 
