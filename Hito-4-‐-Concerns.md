@@ -30,4 +30,14 @@ En este proyecto no estamos desarrollando la posibilidad de que la aplicación s
 
 Esta decisión la tomamos basándonos en el hecho de que permitir que la aplicación sea escalable horizontalmente, implicaría dedicar una parte significante del tiempo para implentarlo, ya que no tenemos experiencia en plataformas que lo permitan como Docker ni Kubernetes. Lo cual aumenta el costo al incluir la curva de aprendizaje.
 
-En cambio, si nos enfocamos en el rendimiento, podíamos trabajar en eso a la par que desarrollabamos las otras funcionalidades en conjunto con la migración. Contribuyendo a un mejor manejo del tiempo, gracias a que estamos trabajando con herramientas que ya conocíamos, y minimizaba las curvas de aprendizaje al manejo de Javascricpt y Django
+En cambio, si nos enfocamos en el rendimiento, podíamos trabajar en eso a la par que desarrollábamos las otras funcionalidades en conjunto con la migración. Contribuyendo a un mejor manejo del tiempo, gracias a que estamos trabajando con herramientas que ya conocíamos, y minimizaba las curvas de aprendizaje al manejo de JavaScript y Django
+
+### **Trade-Off 2:** 
+En el proyecto se decidió que nos enfocaríamos en la usabilidad de las herramientas más que en agregar funcionalidades muy avanzadas. Esto es debido a la limitación de tiempo que tenemos como equipo, para implementar una aplicación que tenga una gran cantidad de funcionalidades sin comprometer la simplicidad de uso. 
+
+La decisión fue basada en la idea de que al desarrollar muchas funcionalidades, requeriría una gran parte de nuestro esfuerzo y tiempo para implementar de manera correcta, Lo que aumentaría el costo en términos de desarrollo y también crearía más complejidad en la interfaz. Esto podría causar que la experiencia de usuario disminuyera. 
+
+En cambio, al enfocarse en la usabilidad, se asegura que la aplicación sea intuitiva y fácil de usar. La cual permitiría al usuario hacer lo que necesite sin necesidad de aprender herramientas más complejas.
+
+Esto nos ha permitido concentrarnos en tecnologías y patrones de diseño que ya conocemos, optimizando el flujo de trabajo, y asegurando que el desarrollo avance de manera eficiente. 
+
