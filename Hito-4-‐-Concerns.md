@@ -6,6 +6,8 @@
 
 *Análisis de diseño:* Considerando el código funcional desarrollado en Python, cada una de las funcionalidades implementadas corresponden a una función, por lo tanto si cumple con una arquitectura modular. Por otro lado, para la migración a una aplicación web, se esta desarrollando una API con el fin de mantener la modularidad y continuar con un diseño que permita añadir o modificar funcionalidades sin dañar el sistema base. 
 
+##
+
 **Concern 2: El proyecto es interoperable y adaptable**
 
 *Descripción:* La aplicación es capaz de recuperar datos dinámicamente y es adaptable a entornos distintos al actual. Debido a la funcionalidad de generar informes en formato PDF es necesario poder recuperar los datos generados durante la sesión, tales como las mediciones y las observaciones hechas por los médicos. Por otro lado, es adaptable para un futuro en el que la aplicación se integre con un sistema que sea distinto al actual, por ejemplo uno que necesite de una base de datos relacional.
@@ -14,9 +16,14 @@
 
 *Análisis de diseño:* Actualmente, los servicios permiten solicitar datos desde una API externa en tiempo real. Estos servicios deben ser modulares para que puedan ser reemplazados o integrados con una base de datos en el futuro. El sistema debe ser capaz de sincronizar los datos entre la API y la base de datos en el futuro. Por ejemplo, si un radiólogo realiza mediciones en una imagen, estos datos deberían poder almacenarse tanto en la base de datos como ser recuperados mediante la API cuando sea necesario.
 
-**Concern 3:**
-*Descripción:*
-*Impacto:*
-*Análisis de diseño:*
+##
+
+**Concern 3: El proyecto se encuentra disponible constantemente**
+*Descripción:* Como el proyecto se trata de una aplicación web, esta debe estar disponible en todo momento, ya que no se debe limitar la funcionalidad de una aplicación web.
+ 
+*Impacto:* Esto afectará en la necesidad de tener que cargar la aplicación en un servidor y asignarle una url, y que sea de acceso público. Además de poder manejar la arquitectura modelo-servidor, pudiendo manejar de forma adecuada las solicitudes HTTP.
+*Análisis de diseño:* Actualmente la aplicación consiste en una API donde se encuentra implementada la funcionalidad, la cual incluye la apertura de la imagen DICOM, obtener información de esta como lo es el pixal spacing y más. La interacción con la API es por medio de solicitudes HTTP, donde se utiliza el método POST para pasarle al backend la imágen, y obtener la información necesaria de esta, utilizando el método GET.
+
+##
 
 **Trade-Offs**
